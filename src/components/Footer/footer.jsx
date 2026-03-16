@@ -43,7 +43,9 @@ const Footer = () => {
       </div>
       <div className={styles.copyrightBar}>
         <p>
-          Designed & Maintained by <span>Softons Web Design Solution</span> | Copyright @ 2022, All Rights Reserved.
+          {/* Designed & Maintained by <span>Softons Web Design Solution</span> */}
+           {/* | */}
+            Copyright @ 2022, All Rights Reserved.
         </p>
       </div>
     </footer>
